@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ShieldRed
+  m_Shader: {fileID: -6465566751694194690, guid: 23c5f0de97e3318419e63718a9852258,
+    type: 3}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - Texture2D_1F478C03:
+        m_Texture: {fileID: 2800000, guid: bd6fbca858c03cc4ea6b7e58f12fadee, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_2A291044:
+        m_Texture: {fileID: 2800000, guid: ba3a32a1a011329448514f8a13cffc49, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_5922CD8C:
+        m_Texture: {fileID: 2800000, guid: c8c49ec2a2689224489da21be7cd1e3f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_6FFF4D76:
+        m_Texture: {fileID: 2800000, guid: c4f374c9d78ebeb47b7ae123e95799bc, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - CracksAmount_: -1
+    - Vector1_18A3404A: 0.5
+    - Vector1_31021DDC: 0.08
+    - Vector1_4587019E: 0.56
+    - Vector1_51BFBD03: 0.5
+    - Vector1_716BEF92: 0.8
+    - Vector1_8DC16C3A: 5
+    - Vector1_B5595BED: 0.1
+    - Vector1_BB4ECB23: 6
+    - Vector1_BDFE0B9D: 1
+    - Vector1_CC1AB981: 0.06
+    - Vector1_EA13C462: 8
+    - Vector1_F826F912: 0.7
+    - Vector1_FDB5AB2: 0.53
+    m_Colors:
+    - Color_E9DB1EE3: {r: 0.7490196, g: 0, b: 0.06666667, a: 1}
+    - Vector2_B4F60CF: {r: 3, g: 1.8, b: 0, a: 0}
+    - _Color: {r: 0.4013897, g: 0.052537918, b: 0.052537918, a: 1}

@@ -1,0 +1,6 @@
+2021/05/25
+	- Improvements.
+		+ First release using FlexSceneManager! Lobby and Worlds now supports scene stacking with any number of scenes.
+		+ Many aspects of the lobby can now be overriden for customization, such as room name requirements, custom start conditions, and more.
+		+ LobbyNetwork now has callbacks to give you more control.
+		+ Rooms can now be passworded!

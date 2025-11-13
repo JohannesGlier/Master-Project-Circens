@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Base_GroundPlane_Neutral_5
+  m_Shader: {fileID: -6465566751694194690, guid: 006246ce7bb6eec4484c495dea0f2a30,
+    type: 3}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - Texture2D_12821E5E:
+        m_Texture: {fileID: 10300, guid: 0000000000000000f000000000000000, type: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_2EA70DD1:
+        m_Texture: {fileID: 2800000, guid: 54c6b96175fcde549b3a33c73cd341c0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_3071F69E:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_40EA280:
+        m_Texture: {fileID: 2800000, guid: ae7c0c0955c72ca4eb23a1f8949b7f1a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_BE2DD3B6:
+        m_Texture: {fileID: 2800000, guid: 92a902d270bf15c46909e10f4c8551f8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_E1894F2A:
+        m_Texture: {fileID: 2800000, guid: 6b80510b0f2f656429b7c31a3857a7f4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2DAsset_1A4DB57F_Out_0:
+        m_Texture: {fileID: 2800000, guid: 130dab7b0a336e04e97b73b542c46537, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2DAsset_BD48E30C_Out_0:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TripTextureSampler_B4172B38_Texture2DD02DC67C_3001483222:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - Boolean_297CCDDE: 0
+    - Boolean_362D233: 1
+    - Boolean_56E5122A: 1
+    - Boolean_900CE4B0: 1
+    - Boolean_DE25CA76: 0
+    - Boolean_E4B7FE7D: 1
+    - Boolean_F367974C: 0
+    - Vector1_22FA39DA: 0.5
+    - Vector1_2CFC3509: 0.55
+    - Vector1_3771712F: 1
+    - Vector1_4B65E8ED: 20.1
+    - Vector1_718D8B12: 0.5
+    - Vector1_8B004E27: -0.28
+    - Vector1_8E4EDD6F: 10.5
+    - Vector1_A5BB280F: 3
+    - Vector1_D7C446DD: 20
+    - Vector1_F092DD49: 1
+    m_Colors:
+    - Color_54DFA80: {r: 0.7490196, g: 0.7490196, b: 0.7490196, a: 1}
+    - Color_595B6A6D: {r: 0, g: 0.7490196, b: 0.31764707, a: 1}
+    - Color_98AB71B9: {r: 1, g: 0.3146514, b: 0, a: 0}
+    - Color_BF60517F: {r: 2.9960785, g: 0, b: 0, a: 1}
+    - Color_C8F3B44D: {r: 0, g: 0.17153567, b: 1, a: 0}

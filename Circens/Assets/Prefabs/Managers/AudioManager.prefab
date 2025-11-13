@@ -1,0 +1,631 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3099367339798347687
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3099367339798347684}
+  - component: {fileID: 3099367339798347685}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3099367339798347684
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3099367339798347687}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3099367339798347685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3099367339798347687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 876887fe05e561d42b5488b42329fc93, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  themes:
+  - name: Battle_Theme
+    clips:
+    - {fileID: 8300000, guid: 1f7da5f0e0ad5d141bb9537b871e2d5f, type: 3}
+    loop: 1
+    spatial: 0
+    volume: 0.3
+    pitch: 1
+    minDistance: 0
+    maxDistance: 0
+    spread: 0
+    source: {fileID: 0}
+  - name: Menu_Theme
+    clips:
+    - {fileID: 8300000, guid: 92e6ea9323c431f4b9e78d02200ce05c, type: 3}
+    loop: 1
+    spatial: 0
+    volume: 0.3
+    pitch: 1
+    minDistance: 0
+    maxDistance: 0
+    spread: 0
+    source: {fileID: 0}
+  sounds:
+  - name: Akimbo_Hit_Champion
+    clips:
+    - {fileID: 8300000, guid: a7b4360f6cd82bb4fbab3449218698e5, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Akimbo_Reload
+    clips:
+    - {fileID: 8300000, guid: b0f86faa210cd6542bf04fed039f3f38, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Akimbo_Shot
+    clips:
+    - {fileID: 8300000, guid: f2dd81aea3b3f03499bab98f7f0983ef, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Akimbo_Hit_Wall
+    clips:
+    - {fileID: 8300000, guid: a39b831dc1bef9f4caabf824eaca14b2, type: 3}
+    - {fileID: 8300000, guid: e1a36404c3fc369468267be7bf60d141, type: 3}
+    - {fileID: 8300000, guid: 9b1bade75783a874780abe876e6c09fe, type: 3}
+    - {fileID: 8300000, guid: 6c89c6914843d664ba17b3d4c19a91b8, type: 3}
+    - {fileID: 8300000, guid: 12f6a918e338ce643a2f951a43cf7465, type: 3}
+    - {fileID: 8300000, guid: 400b8a62b007b8a42bbbf57a58142bf5, type: 3}
+    - {fileID: 8300000, guid: 9b7fb518cd040bc4abc52063381f3b0d, type: 3}
+    - {fileID: 8300000, guid: 57956d9cca566ac40ae73b5bebf2553e, type: 3}
+    - {fileID: 8300000, guid: 6e329e1df609ec34f8414d7fdc76331b, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shield_Deflect_Single_Hit
+    clips:
+    - {fileID: 8300000, guid: 2ae5788cfff6c2e469b2f71937288c36, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shield_Activate
+    clips:
+    - {fileID: 8300000, guid: d68e8d55a5d84ec428e0847dc3ae2bea, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shield_Break
+    clips:
+    - {fileID: 8300000, guid: f48265f76512ca04c9d7bc1e6332c232, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shield_Deactivate
+    clips:
+    - {fileID: 8300000, guid: f6d04800a1b44f44ab1aa26b3461dcad, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shield_Deflect_Continuous_Hit
+    clips:
+    - {fileID: 8300000, guid: 017403f6f01840748b67ac5157813a87, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shotgun_Current_Shot_Loaded
+    clips:
+    - {fileID: 8300000, guid: 06d3eeed3ce07a845a29476add747102, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shotgun_Fully_Loaded
+    clips:
+    - {fileID: 8300000, guid: cb2ed49821cefea489044452fa34acc6, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shotgun_Hit_Champion
+    clips:
+    - {fileID: 8300000, guid: 3a4fc642d2ca5e042a1832b5073819c4, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shotgun_Hit_Wall
+    clips:
+    - {fileID: 8300000, guid: 35c19939833206841b6189cbe05cd759, type: 3}
+    - {fileID: 8300000, guid: fd5d2f425b22ed54d811d7c636418552, type: 3}
+    - {fileID: 8300000, guid: 39a049e1599f1fb49a6a732a58f2083a, type: 3}
+    - {fileID: 8300000, guid: 95a280b4e803c8b4ea9a4b00ba409b76, type: 3}
+    - {fileID: 8300000, guid: 28d21395a3822e04b906ca9f32e26358, type: 3}
+    - {fileID: 8300000, guid: 43a2c035ff6101d408b66502c95cfdb1, type: 3}
+    - {fileID: 8300000, guid: 5197cf2951c68f7458b14fce3e86c585, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shotgun_Shot
+    clips:
+    - {fileID: 8300000, guid: 1749c6635a6015a409e635fcb96a478c, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shuriken_Catch
+    clips:
+    - {fileID: 8300000, guid: cba0b87609b138c458e4faeba494ee6a, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shuriken_Hit_Champion
+    clips:
+    - {fileID: 8300000, guid: fbce7970b7f5c7d48b46608c6ed84f88, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shuriken_Hit_Wall
+    clips:
+    - {fileID: 8300000, guid: 6d6f3b7f9f68cf444a072e6fbcaccf28, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shuriken_On_Wall
+    clips:
+    - {fileID: 8300000, guid: 8bb7242509e2a3644bd997a57b8a84f4, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shuriken_Return
+    clips:
+    - {fileID: 8300000, guid: 5dd1e81f094e62c4693acf59681a3ed8, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shuriken_Shot
+    clips:
+    - {fileID: 8300000, guid: 626afe6a0257bd349a7eaa484b2d76ad, type: 3}
+    - {fileID: 8300000, guid: dfa05a5648bdd0b4dbfb1e9807885ee1, type: 3}
+    - {fileID: 8300000, guid: ae6d6e8d8db79d54aad249b420bb5edd, type: 3}
+    - {fileID: 8300000, guid: b464e6d8c00b03541a0ce8b94dc0b38d, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Hitmarker
+    clips:
+    - {fileID: 8300000, guid: a369bdcba438aa144a6ac8cb1a94e54c, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Captured_The_Flag
+    clips:
+    - {fileID: 8300000, guid: 48018cae18b59744f8a6e606a2c3c57d, type: 3}
+    loop: 0
+    spatial: 0
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Denied_The_Flag
+    clips:
+    - {fileID: 8300000, guid: af169353c6f203e458fc1c7cd30bf311, type: 3}
+    loop: 0
+    spatial: 0
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Victory
+    clips:
+    - {fileID: 8300000, guid: 4ae82b5f99e468644a783efecf27acff, type: 3}
+    loop: 0
+    spatial: 0
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Defeat
+    clips:
+    - {fileID: 8300000, guid: 98d5f7d18225058438eed0088a36eee6, type: 3}
+    loop: 0
+    spatial: 0
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Goes_Havok
+    clips:
+    - {fileID: 8300000, guid: c62e9895be175a84eb56ad6d0843b6ed, type: 3}
+    loop: 0
+    spatial: 0
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Hook
+    clips:
+    - {fileID: 8300000, guid: db182fd91dce5e045b358cafa9c6a365, type: 3}
+    loop: 1
+    spatial: 1
+    volume: 0.26
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Hook_Hit_Champion
+    clips:
+    - {fileID: 8300000, guid: e309266d7e630b649b514f8348a4006b, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Hook_Hit_Wall
+    clips:
+    - {fileID: 8300000, guid: b824d8523b292c74daafb77e112e7051, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Hook_Unleashed
+    clips:
+    - {fileID: 8300000, guid: 1c9eecc07452f0f45a97115bd966c921, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Laser_Hit_Champion
+    clips:
+    - {fileID: 8300000, guid: 91d66adbdfd8421429d462d9357c07bd, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Laser_Hit_Wall
+    clips:
+    - {fileID: 8300000, guid: c436449d9fef1a6469cf425015f6f7b8, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Laser_Loaded
+    clips:
+    - {fileID: 8300000, guid: 218f4dcce9dd7f346abf6d3dc956916d, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Laser_Hold_End
+    clips:
+    - {fileID: 8300000, guid: d65a571537ed4cd49b740eff6605322f, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Laser_Shot_Hold
+    clips:
+    - {fileID: 8300000, guid: 5369c79f64a1fb54ab3f763afaf4368f, type: 3}
+    loop: 1
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Shield_Hit_Champion
+    clips:
+    - {fileID: 8300000, guid: a4ce2b1003414e648bf20f30757ce09b, type: 3}
+    loop: 1
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Laser_Shot_Single
+    clips:
+    - {fileID: 8300000, guid: 3c4f0d59c1e1788429b78fff9437a9f4, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Champion_Collision
+    clips:
+    - {fileID: 8300000, guid: dd571f1e1134df3449153adfb7bddb7b, type: 3}
+    loop: 0
+    spatial: 0
+    volume: 0.26
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Champion_Defeat
+    clips:
+    - {fileID: 8300000, guid: ab6c37a57e1162c45896978e619ef909, type: 3}
+    loop: 0
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Button_Click
+    clips:
+    - {fileID: 8300000, guid: 62524f5f1d5377947b5aa236e2041803, type: 3}
+    loop: 0
+    spatial: 0
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Button_Back
+    clips:
+    - {fileID: 8300000, guid: d88836680274f7f4db7fe4e6f3b49d24, type: 3}
+    loop: 0
+    spatial: 0
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Base_Capture_Winter
+    clips:
+    - {fileID: 8300000, guid: 50481f580dc892e42b3749d1c3c1319c, type: 3}
+    loop: 0
+    spatial: 0
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Base_Capture_Summer
+    clips:
+    - {fileID: 8300000, guid: 9d361956992e41f4b99aa4760549d25e, type: 3}
+    loop: 0
+    spatial: 0
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Base_Capping_Summer
+    clips:
+    - {fileID: 8300000, guid: cf161fbe0d1378842985ca82878ab194, type: 3}
+    loop: 1
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 3
+    maxDistance: 17
+    spread: 0
+    source: {fileID: 0}
+  - name: Base_Capping_Winter
+    clips:
+    - {fileID: 8300000, guid: cc58fa10b873a3d4d8c52e6729deaf01, type: 3}
+    loop: 1
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 3
+    maxDistance: 17
+    spread: 0
+    source: {fileID: 0}
+  - name: Base_Decap_Summer
+    clips:
+    - {fileID: 8300000, guid: 19c676d2ab4613b4ba3cb8ddd8f97052, type: 3}
+    loop: 1
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 3
+    maxDistance: 17
+    spread: 0
+    source: {fileID: 0}
+  - name: Base_Decap_Winter
+    clips:
+    - {fileID: 8300000, guid: 170cf76dee2440f44b6d9f8f6125aed8, type: 3}
+    loop: 1
+    spatial: 1
+    volume: 0.3
+    pitch: 1
+    minDistance: 3
+    maxDistance: 17
+    spread: 0
+    source: {fileID: 0}
+  interfaceSounds:
+  - name: Button_Click
+    clips:
+    - {fileID: 8300000, guid: 62524f5f1d5377947b5aa236e2041803, type: 3}
+    loop: 0
+    spatial: 0
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  - name: Button_Back
+    clips:
+    - {fileID: 8300000, guid: d88836680274f7f4db7fe4e6f3b49d24, type: 3}
+    loop: 0
+    spatial: 0
+    volume: 0.3
+    pitch: 1
+    minDistance: 1
+    maxDistance: 40
+    spread: 0
+    source: {fileID: 0}
+  masterVolume: 100
+  musicVolume: 0.3
+  soundEffectVolume: 0.3
+  interfaceSoundVolume: 0.3
+  soundsOn: 1

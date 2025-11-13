@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SafeZoneRed
+  m_Shader: {fileID: -6465566751694194690, guid: 2087bee4f8ffb3248a06c335e925789e,
+    type: 3}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - Texture2D_B42579CF:
+        m_Texture: {fileID: 2800000, guid: 037377543fbebba41956fdb02a8aca14, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - Boolean_91B76E6: 0
+    - Boolean_B609B3A4: 1
+    - Vector1_6302FD: 1.86
+    - Vector1_972AE9DC: 0.2
+    - Vector1_B154852B: 0.014
+    - Vector1_C27584E: 0.273
+    - Vector1_C4151D50: 0.004
+    - Vector1_F66A7CBA: 0.185
+    m_Colors:
+    - Color_18CFA636: {r: 8.47419, g: 0, b: 0, a: 1}
+    - Color_26E06247: {r: 8.47419, g: 0, b: 0, a: 1}
+    - Vector2_A89D53F0: {r: 30, g: 35, b: 0, a: 0}

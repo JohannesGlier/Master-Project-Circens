@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: C_Traktor_W
+  m_Shader: {fileID: -6465566751694194690, guid: 54e4a22c93e37f34bb1853c6b847f89e,
+    type: 3}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - Texture2D_43993B0B:
+        m_Texture: {fileID: 2800000, guid: ec48ec690ef20b144aebb153d4814213, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - Vector1_546FB8C2: 1
+    - Vector1_5844D163: 1
+    - Vector1_925C7C13: 1
+    - Vector1_A4E00724: 1
+    m_Colors:
+    - Color_98881CA5: {r: 0, g: 0.41176462, b: 1, a: 0}
+    - Color_CCCECDA9: {r: 3.8181438, g: 8, b: 0, a: 0}
+    - Color_D94C13C2: {r: 0, g: 2, b: 1.7245164, a: 0}

@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Base_Wall_Neutral_2
+  m_Shader: {fileID: -6465566751694194690, guid: 26623322d7a7f1844b25e6547c92dfe5,
+    type: 3}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - Texture2D_2EA70DD1:
+        m_Texture: {fileID: 2800000, guid: 54c6b96175fcde549b3a33c73cd341c0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_3071F69E:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_40EA280:
+        m_Texture: {fileID: 2800000, guid: ae7c0c0955c72ca4eb23a1f8949b7f1a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_BE2DD3B6:
+        m_Texture: {fileID: 2800000, guid: 92a902d270bf15c46909e10f4c8551f8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_E1894F2A:
+        m_Texture: {fileID: 2800000, guid: 6b80510b0f2f656429b7c31a3857a7f4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2DAsset_BD48E30C_Out_0:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TripTextureSampler_B4172B38_Texture2DD02DC67C_3001483222:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - Boolean_362D233: 1
+    - Boolean_56E5122A: 1
+    - Boolean_900CE4B0: 1
+    - Boolean_E4B7FE7D: 1
+    - Boolean_F367974C: 0
+    - Vector1_22FA39DA: 0.5
+    - Vector1_3771712F: 1
+    - Vector1_460FD91: 5
+    - Vector1_4B65E8ED: 447.82
+    - Vector1_54ECAB6: 0.5
+    - Vector1_718D8B12: 0.5
+    - Vector1_8B004E27: 23.35
+    - Vector1_8E4EDD6F: 10.5
+    - Vector1_A5BB280F: 3
+    - Vector1_D7C446DD: 3
+    - Vector1_EA35C705: 0
+    - Vector1_F092DD49: 1
+    - _FillAmount: 0.5
+    m_Colors:
+    - Color_244B86BC: {r: 1.4980392, g: 1.4980392, b: 1.4980392, a: 1}
+    - Color_957CC00F: {r: 1.4980392, g: 0, b: 0, a: 1}
+    - Color_98AB71B9: {r: 1, g: 0.3146514, b: 0, a: 0}
+    - Color_BF60517F: {r: 0, g: 1.0592737, b: 0.44922078, a: 1}
+    - Color_C8F3B44D: {r: 0, g: 0.17153567, b: 1, a: 0}

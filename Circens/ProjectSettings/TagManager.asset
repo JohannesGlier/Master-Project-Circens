@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - FlagManager
+  - Wall
+  - GameManager
+  - TriggerZone
+  - NetworkManager
+  - PlayerCollider
+  - SpawnManager
+  - SceneCamera
+  - LobbySpawnPoint
+  - Master
+  - Player_Red
+  - Player_Blue
+  - Flag_Red
+  - Flag_Blue
+  - Flag_Spawn_Red
+  - Flag_Spawn_Blue
+  - FlagTimer
+  - StatsPanel
+  - ScoreManager
+  - ClientInstance
+  - LobbyCamera
+  - RoomActionCanvas
+  - FX
+  - Spawnpoint
+  - BoardManager
+  - AmmoUI
+  - Shield
+  - Safezone
+  - Flag_Base_Blue
+  - Flag_Base_Red
+  - Base
+  - Safezone_Trigger
+  - Ground_Trigger
+  - Matches_UI
+  - SoundsParent
+  - CursorUI
+  - DollyCam
+  - Spectator
+  - Dolly_Virtual_Cam
+  - UI
+  - DollyTracks
+  - StaticCams
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Player_Blue
+  - Wall
+  - Weapon
+  - AmmoUI
+  - Shield_Red
+  - Shield_Blue
+  - Safezone_Red
+  - Safezone_Blue
+  - Player_Red
+  - 
+  - PostProcessing
+  - ShieldFractures
+  - Projectile
+  - Flag_Blue
+  - Flag_Red
+  - Flag_Neutral
+  - InsideSafezone
+  - Safezone_Trigger
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
